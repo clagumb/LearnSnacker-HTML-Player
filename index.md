@@ -1,4 +1,4 @@
-# Datenschutzerklärung & Impressum – LearnSnacker
+# Datenschutzerklärung & Impressum – Learn Snacker - HTML-Player
 
 **Stand:** 26. November 2026
 
@@ -19,9 +19,9 @@ E-Mail: [spalier-02talg@icloud.com](mailto:spalier-02talg@icloud.com)
 
 ## 2. Grundsatz: Maximale Privatsphäre & Lokale Datenhaltung
 
-Diese Datenschutzerklärung gilt für die iOS- und iPadOS-Anwendung **LearnSnacker** sowie für die zugehörige Informationsseite auf GitHub Pages.
+Diese Datenschutzerklärung gilt für die iOS- und iPadOS-Anwendung **Learn Snacker - HTML-Player** sowie für die zugehörige Informationsseite auf GitHub Pages.
 
-LearnSnacker wurde speziell für den datensparsamen und vertrauensvollen Einsatz im Bildungsbereich, an Schulen und zum individuellen Lernen entwickelt. Sämtliche Funktionen stehen ohne Registrierung zur Verfügung. Ihre Daten verbleiben vollständig auf Ihrem eigenen Gerät:
+Learn Snacker - HTML-Player wurde speziell für den datensparsamen und vertrauensvollen Einsatz im Bildungsbereich, an Schulen und zum individuellen Lernen entwickelt. Sämtliche Funktionen stehen ohne Registrierung zur Verfügung. Ihre Daten verbleiben vollständig auf Ihrem eigenen Gerät:
 
 * **Kein Tracking & Keine Werbung:** Es werden keinerlei Werbenetzwerke, Analyse-Tools, Tracking-Dienste oder Telemetrie-Frameworks eingesetzt.
 * **Kein Benutzerkonto:** Es ist keine Registrierung, keine Anmeldung und keine Eingabe persönlicher Identifikatoren (wie Name, E-Mail-Adresse oder Passwörter) erforderlich.
@@ -30,7 +30,7 @@ LearnSnacker wurde speziell für den datensparsamen und vertrauensvollen Einsatz
 
 ---
 
-## 3. Funktionsweise von LearnSnacker & Datenerfassung
+## 3. Funktionsweise von Learn Snacker - HTML-Player & Datenerfassung
 
 LearnSnacker dient als interaktive Offline-Lernumgebung für modulare Lerneinheiten („Learning Snacks“ im HTML- und ZIP-Format). Die Datenverarbeitung beschränkt sich auf das technisch Notwendige zur lokalen Bereitstellung der Lernfunktionen:
 
