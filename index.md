@@ -1,1 +1,1 @@
-# LearnSnacker-HTML-Player
+# Learn Snacker - HTML-Player
